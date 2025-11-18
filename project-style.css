@@ -1,0 +1,86 @@
+/* Custom styles specifically for the project case study pages */
+
+/* --- Project Header Styling --- */
+.project-header {
+    background-color: #f0f8ff; /* Light blue background */
+    padding: 40px;
+    border-bottom: 5px solid #007bff;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.project-header h1 {
+    font-size: 2.5em;
+    color: #004080; /* Darker blue */
+    margin-bottom: 10px;
+}
+
+.role-summary {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #495057;
+    margin-bottom: 5px;
+}
+
+.timeline {
+    font-style: italic;
+    color: #6c757d;
+}
+
+/* --- Case Study Sections --- */
+.case-study-main {
+    max-width: 1000px;
+}
+
+.section-challenge h2, 
+.section-solution h2, 
+.section-visuals h2,
+.section-other-work h2 {
+    color: #28a745; /* Green color for agriculture theme */
+    border-bottom: 2px solid #28a745;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+/* --- Image Presentation --- */
+.image-container {
+    text-align: center;
+    margin: 40px 0;
+    padding: 20px;
+    border: 1px solid #dee2e6;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.project-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    margin-bottom: 10px;
+}
+
+.caption {
+    font-style: italic;
+    color: #6c757d;
+    font-size: 0.9em;
+}
+
+.note-link {
+    text-align: center;
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 600px) {
+    .project-header {
+        padding: 20px;
+    }
+    .project-header h1 {
+        font-size: 1.8em;
+    }
+    .role-summary {
+        font-size: 1em;
+    }
+}
